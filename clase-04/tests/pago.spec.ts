@@ -14,6 +14,7 @@ async function completarCheckout(page: Page, cvv: string) {
   await page.getByRole('button', { name: 'Confirmar compra' }).click();
 }
 
+// PAGO-01: verifica la confirmacion de una compra con datos validos.
 test('PAGO-01 compra con datos válidos', async ({ page }) => {
   await completarCheckout(page, '123');
 
